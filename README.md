@@ -1,1 +1,3 @@
 # Comp_Metropolis_Hastings
+
+I will compare the parameter sampling of the Metropolis Hastings Algorithm  vs the Gradient Descent Sampler.
